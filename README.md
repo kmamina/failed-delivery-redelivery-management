@@ -1,6 +1,6 @@
 # Failed Delivery and Redelivery Management
 
-**A Business Analysis case study by Amina Shahana** · Version 1.2.1 · January 2027
+**A Business Analysis case study by Amina Shahana** · Version 1.2.2 · January 2027
 
 > How can an online retailer reduce failed first delivery attempts and recover the ones that still fail?
 
