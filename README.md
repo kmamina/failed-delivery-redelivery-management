@@ -1,6 +1,6 @@
 # Failed Delivery and Redelivery Management
 
-**A Business Analysis case study by Amina Shahana** · Version 1.2 · January 2027
+**A Business Analysis case study by Amina Shahana** · Version 1.2.1 · January 2027
 
 > How can an online retailer reduce failed first delivery attempts and recover the ones that still fail?
 
@@ -40,8 +40,6 @@ PDF (row 3) is an **optional detailed appendix** — you do not need it to follo
 | 1 | [`failed-delivery-redelivery-ba-case-study-short.pdf`](failed-delivery-redelivery-ba-case-study-short.pdf) | **Read this first** — 7-page case study: problem, scope, stakeholders/RACI, as-is, root causes, to-be, chosen + rejected option, wireframes, KPIs |
 | 2 | [`failed-delivery-redelivery-ba-workbook.xlsx`](failed-delivery-redelivery-ba-workbook.xlsx) | Working detail with traceable IDs: 22 business rules, 30 requirements, 18 user stories, RTM, 29 UAT cases, assumptions, KPI dictionary, risks |
 | 3 | [`failed-delivery-redelivery-ba-case-study.pdf`](failed-delivery-redelivery-ba-case-study.pdf) | **Optional** detailed appendix — full detailed version with options appraisal, dashboard mock, roadmap and glossary. Not required reading |
-| — | [`rule-review-checklist.md`](rule-review-checklist.md) | Final rules with my 1 Jan 2027 review decisions applied (11 keep / 11 change / 0 remove) |
-| — | [`failed-delivery-rule-review.pdf`](failed-delivery-rule-review.pdf) | Printable rule-review form, updated to the final rules and decisions |
 
 Diagrams and wireframes are in [`assets/`](assets/). IDs (BR, FR, US, UAT, KPI) match across the short
 PDF, workbook and full PDF. Where verification is not yet defined (FR-22 and several non-functional
