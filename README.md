@@ -8,24 +8,19 @@
 
 *Proposed to-be process. The as-is flow, root causes and the full story are in the short case study below.*
 
-## Honest labelling
+## About this case study
 
-Independent portfolio case study for a **fictional online retailer**. The current process, stakeholder
-needs, RACI, root causes, baselines and failure mix are **assumptions** (logged as ASM-01 to ASM-12 in the
-workbook), and every target is a **proposal**, not a result. Nothing here claims real company data,
-stakeholder research or achieved outcomes.
-
-**Rule review:** Amina reviewed all 22 business rules on 1 January 2027 — **11 keep, 11 change,
-0 remove** — and the changed rules (including the 48-hour choice window and 24-hour refusal-dispute
-hold) are applied consistently across the PDFs, workbook, stories, UAT and diagrams. All limits remain
-proposals to validate with real data.
+This is an independent portfolio case study for a **fictional online retailer**: the process, stakeholder
+needs, root causes and baselines are assumptions (ASM-01 to ASM-12 in the workbook) and every target is a
+proposal, not a result. I reviewed all 22 business rules on 1 January 2027 — **11 keep, 11 change,
+0 remove** — including the 48-hour choice window and 24-hour refusal-dispute hold, applied consistently
+across the PDFs, workbook, stories, UAT and diagrams.
 
 ## The short version
 
 **Problem.** Parcels fail at the last metre — nobody home, incomplete address, no building access, payment
 not ready, refusal — and the assumed as-is process discovers this at the doorstep, records it as late free
-text, tells the customer late with no choices, then re-attempts blindly. Illustrative baseline (assumed):
-88% first-attempt success, 70% recovery after failure, 3.6% return-to-origin.
+text, tells the customer late with no choices, then re-attempts blindly. Baseline (illustrative): 88% first-attempt success, 70% recovery after failure, 3.6% return-to-origin.
 
 **Solution.** Prevent → Notify → Recover: validate addresses and capture instructions before dispatch,
 confirm the delivery window, record structured failure reason codes, notify within 15 minutes of the
@@ -45,7 +40,7 @@ PDF (row 3) is an **optional detailed appendix** — you do not need it to follo
 | 1 | [`failed-delivery-redelivery-ba-case-study-short.pdf`](failed-delivery-redelivery-ba-case-study-short.pdf) | **Read this first** — 7-page case study: problem, scope, stakeholders/RACI, as-is, root causes, to-be, chosen + rejected option, wireframes, KPIs |
 | 2 | [`failed-delivery-redelivery-ba-workbook.xlsx`](failed-delivery-redelivery-ba-workbook.xlsx) | Working detail with traceable IDs: 22 business rules, 30 requirements, 18 user stories, RTM, 29 UAT cases, assumptions, KPI dictionary, risks |
 | 3 | [`failed-delivery-redelivery-ba-case-study.pdf`](failed-delivery-redelivery-ba-case-study.pdf) | **Optional** detailed appendix — full detailed version with options appraisal, dashboard mock, roadmap and glossary. Not required reading |
-| — | [`rule-review-checklist.md`](rule-review-checklist.md) | Final rules with Amina's 1 Jan 2027 review decisions applied (11 keep / 11 change / 0 remove) |
+| — | [`rule-review-checklist.md`](rule-review-checklist.md) | Final rules with my 1 Jan 2027 review decisions applied (11 keep / 11 change / 0 remove) |
 | — | [`failed-delivery-rule-review.pdf`](failed-delivery-rule-review.pdf) | Printable rule-review form, updated to the final rules and decisions |
 
 Diagrams and wireframes are in [`assets/`](assets/). IDs (BR, FR, US, UAT, KPI) match across the short
@@ -60,6 +55,6 @@ criteria · traceability · UAT design including exceptions · KPI definition ·
 
 ## Limitations
 
-No real retailer, data or interviews sit behind this study yet; informal input from people about missed deliveries is planned but not yet done, and would be labelled as informal input, not research. The first real step would be measuring
-8–12 weeks of courier data and validating assumptions with operations, support, couriers and customers
-before committing targets. Market-specific law must be checked locally before any real implementation.
+The first real step would be measuring 8–12 weeks of courier data and validating the assumptions with
+operations, support, couriers and customers before committing targets. Market-specific law must be
+checked locally before any real implementation.
